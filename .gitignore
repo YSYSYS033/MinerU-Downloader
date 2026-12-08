@@ -1,0 +1,6 @@
+*
+!.gitignore
+!README.md
+!mineru_downloader.py
+!start.cmd
+!test_downloader.py
